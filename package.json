@@ -1,0 +1,12 @@
+{
+  "name": "star-isle-adventure",
+  "version": "1.0.0",
+  "description": "星屿奇旅 · 离线单机精灵收集冒险游戏",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test.mjs",
+    "test:browser": "node browser-test.cjs"
+  },
+  "engines": { "node": ">=18" }
+}
