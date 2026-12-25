@@ -1,12 +1,17 @@
 # 星屿奇旅 · Star Isle Adventure
 
+**[▶ 在线试玩 · Play in browser](https://keoly2008.github.io/star-isle-adventure/)**
+
+无需下载，点击链接或下方图片即可开始。进度自动保存在当前浏览器。<br>
+Click the link or the image below to play without downloading the game. Your progress is saved automatically in this browser.
+
 《星屿奇旅》是一款可以离线游玩的中文单机网页游戏。从星湾镇出发，带上第一只精灵，在六片野外区域寻找宝箱、挑战怪物，收集 54 种精灵形态。完成图鉴后，还可以留在岛上继续冒险。
 
 Star Isle Adventure is an offline single-player browser game. The game interface is in Chinese. Set out from Starbay Town with your first spirit, hunt for treasure, and battle monsters across six wilderness areas. Collect all 54 spirit forms to complete your field guide, then keep exploring the island at your own pace.
 
-![星屿奇旅的角色和初始伙伴 / Character and starter spirits in Star Isle Adventure](preview.png)
+[![星屿奇旅的角色和初始伙伴 / Character and starter spirits in Star Isle Adventure](preview.png)](https://keoly2008.github.io/star-isle-adventure/)
 
-## 开始游戏 · Getting started
+## 离线游玩 · Playing offline
 
 1. 在 GitHub 的 **Code** 菜单选择 **Download ZIP**，然后解压。<br>
    On GitHub, select **Code → Download ZIP** and extract the archive.
