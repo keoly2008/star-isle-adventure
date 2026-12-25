@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <title>星屿奇旅 · 手绘角色版</title>
+    <!-- STYLES -->
+  </head>
+  <body>
+    <main id="stage">
+      <section id="start" hidden>
+        <div class="scenery">
+          <div id="sparks"></div>
+          <div class="logo"><img id="title" alt="星屿奇旅" /></div>
+          <div id="actors">
+            <button
+              type="button"
+              aria-label="放大预览角色"
+              title="放大预览角色"
+              class="person"
+              onclick="showLook()"
+            >
+              <canvas id="portrait" width="656" height="900"></canvas
+              ><span class="enlarge navy"
+                ><svg
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.1"
+                  stroke-linecap="round"
+                >
+                  <circle cx="10" cy="10" r="7.5" />
+                  <path d="M16 16l5.5 5.5m-15-11.5h7m-3.5-3.5v7" /></svg
+              ></span>
+            </button>
+            <div class="buddy"><img id="starter" alt="初始伙伴" /></div>
+          </div>
+          <div id="choice" class="navy"></div>
+        </div>
+        <div id="passport" class="panel">
+          <div class="bar">
+            <span id="label"></span
+            ><button id="dice" type="button" title="随机外观" aria-label="随机外观"></button>
+          </div>
+          <div class="sheet">
+            <div class="row">
+              <label for="name">姓名</label>
+              <div class="field">
+                <input
+                  id="name"
+                  value="小星"
+                  placeholder="输入你的名字"
+                  autocomplete="off"
+                  maxlength="10"
+                /><button id="rename" title="换个名字" aria-label="换个名字"></button>
+              </div>
+            </div>
+            <div id="options"></div>
+            <div id="submit"></div>
+          </div>
+        </div>
+      </section>
+      <section id="game" hidden>
+        <canvas id="world"></canvas>
+        <div id="labels"></div>
+        <div id="hud"></div>
+        <div id="action"></div>
+        <div id="nav"></div>
+        <div id="walkpad">
+          <button data-dir="0">▲</button><button data-dir="1">◀</button><button data-dir="2">▼</button
+          ><button data-dir="3">▶</button>
+        </div>
+      </section>
+      <section id="fight" hidden></section>
+      <div id="util"></div>
+      <div id="modal" hidden></div>
+      <div id="toast" role="status" hidden></div>
+    </main>
+    <input type="file" accept=".json,application/json" id="file" hidden />
+    <!-- GAME -->
+  </body>
+</html>
